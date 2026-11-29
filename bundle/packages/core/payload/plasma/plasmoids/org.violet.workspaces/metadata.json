@@ -1,0 +1,13 @@
+{
+    "KPlugin": {
+        "Id": "org.violet.workspaces",
+        "Name": "Violet Workspaces",
+        "Description": "Minimalist workspace switcher",
+        "Icon": "preferences-desktop-virtual",
+        "Version": "1.0",
+        "License": "MIT",
+        "Category": "Windows and Tasks"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

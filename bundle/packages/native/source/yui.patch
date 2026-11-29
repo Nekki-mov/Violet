@@ -1,0 +1,20 @@
+diff -ruN a/applets/notifications/notificationwindow.cpp b/applets/notifications/notificationwindow.cpp
+--- a/applets/notifications/notificationwindow.cpp	2025-07-08 13:48:12.000000000 +0200
++++ b/applets/notifications/notificationwindow.cpp	2026-11-29 20:11:07.316913844 +0100
+@@ -1,3 +1,4 @@
++#include <QStandardPaths>
+ /*
+   SPDX-FileCopyrightText: 2024 David Edmundson <davidedmundson@kde.org>
+   SPDX-License-Identifier: GPL-2.0-only OR GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
+@@ -10,7 +11,10 @@
+ #include <PlasmaQuick/PlasmaShellWaylandIntegration>
+ 
+ NotificationWindow::NotificationWindow()
+-    : PlasmaQuick::PlasmaWindow()
++    : PlasmaQuick::PlasmaWindow(
++        QStandardPaths::writableLocation(
++            QStandardPaths::GenericDataLocation)
++        + QStringLiteral("/violet/yui/frame.svg"))
+ {
+     PlasmaShellWaylandIntegration::get(this)->setRole(QtWayland::org_kde_plasma_surface::role_notification);
+     PlasmaShellWaylandIntegration::get(this)->setTakesFocus(false);

@@ -1,0 +1,5 @@
+Base: Debian plasma-workspace 6.3.6-2. Obtain matching .dsc and tarballs from Debian.
+Extract with dpkg-source -x. Apply patches with patch -p1 in extracted root.
+Build using matching Debian build dependencies and CMake/Ninja.
+Previous options: -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_SKIP_RPATH=ON -DBUILD_TESTING=OFF -DPLASMA_X11_DEFAULT_SESSION=OFF -DWITH_X11=ON.
+Targets: krunner and org.kde.plasma.notifications. Rebuild and test when ABI changes.

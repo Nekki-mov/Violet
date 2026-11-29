@@ -1,0 +1,16 @@
+#!/usr/bin/env python3
+from pathlib import Path
+import os, json, socket, subprocess, tempfile, sys
+here=Path(__file__).resolve().parent
+if not __import__('shutil').which('fastfetch'):
+    sys.exit('Optional dependency missing: fastfetch')
+config=json.loads((here/'fastfetch.json').read_text())
+logo=Path(os.environ.get('VIOLET_ORACLE_LOGO',str(here/'assets/oracle.png'))).expanduser()
+if not logo.is_file(): sys.exit(f'Logo not found: {logo}')
+config['logo']['source']=str(logo.resolve())
+for item in config['modules']:
+    if isinstance(item,dict) and item.get('type')=='custom':
+        item['format']=item['format'].replace('@ORACLE_HOST@',socket.gethostname().upper()).replace('@ORACLE_TAGLINE@',os.environ.get('VIOLET_ORACLE_TAGLINE','Violet Terminal System'))
+with tempfile.NamedTemporaryFile(mode='w',suffix='.json',encoding='utf-8') as f:
+    json.dump(config,f); f.flush()
+    sys.exit(subprocess.call(['fastfetch','--config',f.name]))

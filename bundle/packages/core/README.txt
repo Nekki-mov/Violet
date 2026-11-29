@@ -1,0 +1,3 @@
+Violet Core asset candidate. Installs four widgets, Violet Noir color scheme and two icons. Does not activate any theme or change panels. Requires exact recorded Debian package versions, Python 3 and the widget runtime dependencies. Review widget hardware references, fonts, cursor licensing and resource licensing before redistribution. No live graphical test performed.
+
+Portable telemetry: detect PCI graphics and system batteries dynamically. GPU status represents one selected adapter; power represents discharging battery power, not wall consumption. No hardware controls. Revalidate on target hardware.

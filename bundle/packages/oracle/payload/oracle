@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+HERE="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+export KITTY_CONFIG_DIRECTORY="$HERE/kitty"
+export VIOLET_ORACLE_HOME="$HERE"
+exec kitty --class org.violet.oracle --title "ORACLE // $(hostname)" "$@"

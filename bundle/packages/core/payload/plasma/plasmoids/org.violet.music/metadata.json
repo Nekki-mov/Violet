@@ -1,0 +1,13 @@
+{
+    "KPlugin": {
+        "Id": "org.violet.music",
+        "Name": "Violet Music",
+        "Description": "Minimalist Feishin media controller",
+        "Icon": "multimedia-player",
+        "Version": "1.0",
+        "License": "MIT",
+        "Category": "Multimedia"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

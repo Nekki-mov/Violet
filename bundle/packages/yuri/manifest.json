@@ -1,0 +1,25 @@
+{
+  "architecture": "amd64",
+  "versions": {
+    "kwin-wayland": "4:6.3.6-1+deb13u1",
+    "libkf6windowsystem6:amd64": "6.13.0-2",
+    "libplasma6:amd64": "6.3.5-1",
+    "libqt6core6t64:amd64": "6.8.2+dfsg-9+deb13u2",
+    "libqt6qml6:amd64": "6.8.2+dfsg-7",
+    "libqt6quick6:amd64": "6.8.2+dfsg-7",
+    "plasma-desktop": "4:6.3.6-1",
+    "plasma-workspace": "4:6.3.6-2",
+    "plasma-desktop-data": "4:6.3.6-1"
+  },
+  "payload": {
+    "osd/Osd.qml": "b9eb0ec315a81ae8a3e1ea20f53ff497e16b48838b1109eb9cd773cdb6933df0",
+    "osd/OsdItem.qml": "6065d61a915c5e9cc50bd8e32cfee7fc4b1abe6a03ed5e1207346193d53a74b1",
+    "osd/assets/yuri.svg": "2d1503ece8cc0a6b0ee71f8f1816cab139a6b69eb1b3d6bfdf18fee3716d47ba",
+    "runtime/qml/Violet/Yuri/Acrylic/libyuriacrylic.so": "5f5705716dbbb088eb6b704a2ae00ba92220219d7e4b2e069e85fbea8048d112",
+    "runtime/qml/Violet/Yuri/Acrylic/qmldir": "aa1f7e1b9773b117c372f90641851d7d6b3d20624443b085b267b6ed9cba92c1"
+  },
+  "source": {
+    "CMakeLists.txt": "4b422313af2f607bedba2e96a45ddb27b64338cfcb1e7fc1707548fa31e1a1e3",
+    "plugin.cpp": "3154c44786d8b884a4f59e0e8166c5ca892d03211bb0952e880d59a07e65a826"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "charlotte": {
+    "plasma-desktop-data": "4:6.3.6-1",
+    "plasma-workspace": "4:6.3.6-2"
+  },
+  "kanon": {
+    "sddm": "0.21.0+git20250502.4fe234b-2",
+    "plasma-workspace": "4:6.3.6-2"
+  }
+}

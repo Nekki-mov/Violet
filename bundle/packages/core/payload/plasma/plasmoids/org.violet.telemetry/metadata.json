@@ -1,0 +1,13 @@
+{
+    "KPlugin": {
+        "Id": "org.violet.telemetry",
+        "Name": "Violet Telemetry",
+        "Description": "Lightweight system telemetry for Violet Noir",
+        "Icon": "utilities-system-monitor",
+        "Version": "1.0",
+        "License": "MIT",
+        "Category": "System Information"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

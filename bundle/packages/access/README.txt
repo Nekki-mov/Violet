@@ -1,0 +1,1 @@
+Development candidate. Exact Debian versions only. Charlotte requires stock or deployment-managed shell. Kanon installs theme files only; activation and system removal require separate review. Original artwork not included. Review KDE source licenses and bundled assets before redistribution. Do not use on a production machine before graphical tests.

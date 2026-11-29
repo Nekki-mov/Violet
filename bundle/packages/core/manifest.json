@@ -1,0 +1,24 @@
+{
+  "versions": {
+    "plasma-workspace": "4:6.3.6-2",
+    "plasma-desktop": "4:6.3.6-1",
+    "libplasma6": "6.3.5-1",
+    "libqt6qml6": "6.8.2+dfsg-7"
+  },
+  "payload": {
+    "color-schemes/VioletNoir.colors": "2116ebb5c0cf4d85e0e11a8340640a1155a394044509cae24d74a9366210e5f7",
+    "icons/violet-dango.svg": "fcf9eacfd72b40c0e7b8368ea0fdf05bad561982208da317c30cf955cb359303",
+    "icons/violet-oracle.svg": "b2d5d0523ad3bc511149d46d4d0b47561b63f29723dbd878a19edc36a22951b2",
+    "plasma/plasmoids/org.violet.clock/contents/ui/main.qml": "43965ca4a9dfa1570e0ad31e0f3054839cde2c905cd5148d3f4a15471a5763cd",
+    "plasma/plasmoids/org.violet.clock/metadata.json": "1ca4610a4018c08b8864c3a67b531b0ba39336db126fc7868359eff57217df40",
+    "plasma/plasmoids/org.violet.music/contents/scripts/music.py": "c560b729e680c3b2c105309daf8368ead85cb7680f84356f6149437bc82e8073",
+    "plasma/plasmoids/org.violet.music/contents/ui/main.qml": "9543e02d151455b02171f75e3695d46cf967433a345b5dfac23f5031db6779bc",
+    "plasma/plasmoids/org.violet.music/metadata.json": "3d249a363535be1021ea4e84d2160f4dfb39af3c2bc2d920198aaf4e8db5665a",
+    "plasma/plasmoids/org.violet.telemetry/contents/scripts/telemetry.py": "8f733a23ab0fd4b9faf30895e9306375702529ff6fb9d602929874377d8c729b",
+    "plasma/plasmoids/org.violet.telemetry/contents/ui/main.qml": "1315d6c6d4eee7a3c639bc1384ae77f415ce7ec4bd7933272407d2916c2046f8",
+    "plasma/plasmoids/org.violet.telemetry/contents/ui/main.qml.pre-energy": "d1a7cc1324a52fb0c0136ff098200a8a3ed942a13e6ffdea40c951d8a6520791",
+    "plasma/plasmoids/org.violet.telemetry/metadata.json": "b1f3ff02401d17def297ac1150a7dedd777f227007967f3ea3a8ecece393ae1a",
+    "plasma/plasmoids/org.violet.workspaces/contents/ui/main.qml": "4d706382e6c75ab86d81b277ef791801dfb79df2094ffc0118bcf7947da3cda5",
+    "plasma/plasmoids/org.violet.workspaces/metadata.json": "bc06b82b4e1cc1ae7673f8c20dc6ceefc29be92245d4a37e182e5b18996c144b"
+  }
+}

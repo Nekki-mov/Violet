@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <g id="center" transform="translate(16,16)">
+    <path d="M0 0 H32 V32 H0 Z" fill="#211925" fill-opacity="0.76" />
+  </g>
+  <g id="mask-center" transform="translate(16,156)">
+    <path d="M0 0 H32 V32 H0 Z" fill="#000000" />
+  </g>
+  <g id="top" transform="translate(76,16)">
+    <path d="M0 0 H32 V12 H0 Z" fill="#211925" fill-opacity="0.76" />
+    <path d="M0 0 H32 V1 H0 Z" fill="#ff69ac" fill-opacity="0.10" />
+  </g>
+  <g id="mask-top" transform="translate(76,156)">
+    <path d="M0 0 H32 V12 H0 Z" fill="#000000" />
+  </g>
+  <g id="bottom" transform="translate(136,16)">
+    <path d="M0 0 H32 V12 H0 Z" fill="#211925" fill-opacity="0.76" />
+    <path d="M0 11 H32 V12 H0 Z" fill="#ff69ac" fill-opacity="0.10" />
+  </g>
+  <g id="mask-bottom" transform="translate(136,156)">
+    <path d="M0 0 H32 V12 H0 Z" fill="#000000" />
+  </g>
+  <g id="left" transform="translate(196,16)">
+    <path d="M0 0 H12 V32 H0 Z" fill="#211925" fill-opacity="0.76" />
+    <path d="M0 0 H1 V32 H0 Z" fill="#ff69ac" fill-opacity="0.10" />
+  </g>
+  <g id="mask-left" transform="translate(196,156)">
+    <path d="M0 0 H12 V32 H0 Z" fill="#000000" />
+  </g>
+  <g id="right" transform="translate(256,16)">
+    <path d="M0 0 H12 V32 H0 Z" fill="#211925" fill-opacity="0.76" />
+    <path d="M11 0 H12 V32 H11 Z" fill="#ff69ac" fill-opacity="0.10" />
+  </g>
+  <g id="mask-right" transform="translate(256,156)">
+    <path d="M0 0 H12 V32 H0 Z" fill="#000000" />
+  </g>
+  <g id="topleft" transform="translate(16,76)">
+    <path d="M12 0 V12 H0 A12 12 0 0 1 12 0 Z" fill="#211925" fill-opacity="0.76" />
+    <path d="M0 12 A12 12 0 0 1 12 0 L12 1 A11 11 0 0 0 1 12 Z" fill="#ff69ac" fill-opacity="0.10" />
+  </g>
+  <g id="mask-topleft" transform="translate(16,216)">
+    <path d="M12 0 V12 H0 A12 12 0 0 1 12 0 Z" fill="#000000" />
+  </g>
+  <g id="topright" transform="translate(76,76)">
+    <path d="M0 0 A12 12 0 0 1 12 12 H0 Z" fill="#211925" fill-opacity="0.76" />
+    <path d="M0 0 A12 12 0 0 1 12 12 L11 12 A11 11 0 0 0 0 1 Z" fill="#ff69ac" fill-opacity="0.10" />
+  </g>
+  <g id="mask-topright" transform="translate(76,216)">
+    <path d="M0 0 A12 12 0 0 1 12 12 H0 Z" fill="#000000" />
+  </g>
+  <g id="bottomleft" transform="translate(136,76)">
+    <path d="M0 0 H12 V12 A12 12 0 0 1 0 0 Z" fill="#211925" fill-opacity="0.76" />
+    <path d="M0 0 A12 12 0 0 0 12 12 L12 11 A11 11 0 0 1 1 0 Z" fill="#ff69ac" fill-opacity="0.10" />
+  </g>
+  <g id="mask-bottomleft" transform="translate(136,216)">
+    <path d="M0 0 H12 V12 A12 12 0 0 1 0 0 Z" fill="#000000" />
+  </g>
+  <g id="bottomright" transform="translate(196,76)">
+    <path d="M0 0 H12 A12 12 0 0 1 0 12 Z" fill="#211925" fill-opacity="0.76" />
+    <path d="M12 0 A12 12 0 0 1 0 12 L0 11 A11 11 0 0 0 11 0 Z" fill="#ff69ac" fill-opacity="0.10" />
+  </g>
+  <g id="mask-bottomright" transform="translate(196,216)">
+    <path d="M0 0 H12 A12 12 0 0 1 0 12 Z" fill="#000000" />
+  </g>
+  <rect id="hint-top-margin" x="350" y="16" width="2" height="8" fill="#ff00ff" />
+  <rect id="hint-bottom-margin" x="350" y="16" width="2" height="8" fill="#ff00ff" />
+  <rect id="hint-left-margin" x="350" y="16" width="8" height="2" fill="#ff00ff" />
+  <rect id="hint-right-margin" x="350" y="16" width="8" height="2" fill="#ff00ff" />
+  <defs>
+    <linearGradient id="st" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-opacity="0" />
+      <stop offset="1" stop-opacity="0.18" />
+    </linearGradient>
+    <linearGradient id="sb" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-opacity="0" />
+      <stop offset="1" stop-opacity="0.18" />
+    </linearGradient>
+    <linearGradient id="sl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-opacity="0" />
+      <stop offset="1" stop-opacity="0.18" />
+    </linearGradient>
+    <linearGradient id="sr" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-opacity="0" />
+      <stop offset="1" stop-opacity="0.18" />
+    </linearGradient>
+    <radialGradient id="stl" cx="1" cy="1" r="1">
+      <stop offset="0" stop-opacity="0.18" />
+      <stop offset=".5" stop-opacity="0.18" />
+      <stop offset="1" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="str" cx="0" cy="1" r="1">
+      <stop offset="0" stop-opacity="0.18" />
+      <stop offset=".5" stop-opacity="0.18" />
+      <stop offset="1" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="sbl" cx="1" cy="0" r="1">
+      <stop offset="0" stop-opacity="0.18" />
+      <stop offset=".5" stop-opacity="0.18" />
+      <stop offset="1" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="sbr" cx="0" cy="0" r="1">
+      <stop offset="0" stop-opacity="0.18" />
+      <stop offset=".5" stop-opacity="0.18" />
+      <stop offset="1" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect id="shadow-top" x="16" y="320" width="32" height="12" fill="url(#st)" />
+  <rect id="shadow-bottom" x="66" y="320" width="32" height="12" fill="url(#sb)" />
+  <rect id="shadow-left" x="116" y="320" width="12" height="32" fill="url(#sl)" />
+  <rect id="shadow-right" x="166" y="320" width="12" height="32" fill="url(#sr)" />
+  <rect id="shadow-topleft" x="216" y="320" width="24" height="24" fill="url(#stl)" />
+  <rect id="shadow-topright" x="266" y="320" width="24" height="24" fill="url(#str)" />
+  <rect id="shadow-bottomleft" x="316" y="320" width="24" height="24" fill="url(#sbl)" />
+  <rect id="shadow-bottomright" x="366" y="320" width="24" height="24" fill="url(#sbr)" />
+  <rect id="shadow-hint-top-margin" x="350" y="80" width="2" height="12" fill="#ff00ff" />
+  <rect id="shadow-hint-bottom-margin" x="350" y="80" width="2" height="12" fill="#ff00ff" />
+  <rect id="shadow-hint-left-margin" x="350" y="80" width="12" height="2" fill="#ff00ff" />
+  <rect id="shadow-hint-right-margin" x="350" y="80" width="12" height="2" fill="#ff00ff" />
+  <rect id="hint-stretch-borders" x="400" y="16" width="4" height="4" fill="#ff00ff" />
+</svg>

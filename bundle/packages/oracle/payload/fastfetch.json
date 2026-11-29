@@ -1,0 +1,49 @@
+{
+    "logo": {
+        "type": "kitty",
+        "source": "@ORACLE_LOGO@",
+        "width": 28,
+        "padding": {
+            "top": 1,
+            "left": 2,
+            "right": 4
+        }
+    },
+    "display": {
+        "separator": "  ",
+        "color": {
+            "keys": "38;2;203;166;247",
+            "title": "38;2;180;190;254",
+            "output": "38;2;205;214;244"
+        }
+    },
+    "modules": [
+        "break",
+        {
+            "type": "custom",
+            "format": "@ORACLE_HOST@ // ORACLE"
+        },
+        {
+            "type": "custom",
+            "format": "@ORACLE_TAGLINE@"
+        },
+        "separator",
+        "os",
+        "kernel",
+        "de",
+        "shell",
+        "cpu",
+        {
+            "type": "gpu",
+            "detectionMethod": "pci",
+            "key": "GPU {index}"
+        },
+        "memory",
+        "disk",
+        "battery",
+        "uptime",
+        "break",
+        "colors",
+        "break"
+    ]
+}
