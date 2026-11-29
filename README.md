@@ -56,3 +56,5 @@ Only after reviewing the results, on a disposable compatible desktop:
 Based on KDE Plasma, KRunner, KDE notifications, Breeze, SDDM and Kitty. Existing copyright and license notices are retained. Violet's own licensing and the provenance of all derived files and artwork must be resolved before public distribution. See `docs/DISTRIBUTION.md`. No blanket license is asserted over third-party work.
 
 Made with love, caffeine and taiyaki.
+
+P.S. Hey Thadah, if you're reading this, ur cool! :3
